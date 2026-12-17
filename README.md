@@ -62,8 +62,10 @@ installs the editable project with its pinned development extra, then runs
 to immutable commits. The workflow has read-only repository contents permission
 and needs no configured credentials or external applications.
 
-Local checks have passed; actual GitHub Actions execution remains pending until
-the workflow is pushed and triggered on GitHub.
+The repository setup has been merged into `main`. Windows CI passed on both the
+pull request and `main`, including installation on a GitHub-hosted Windows runner,
+Ruff, unittest, and dependency consistency checks. A fresh installation on the
+user's Windows machine remains unverified.
 
 ## Illustrative settings and future integration
 
