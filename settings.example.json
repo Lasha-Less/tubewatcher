@@ -1,0 +1,10 @@
+{
+  "channel_handle": "@YOUR_CHANNEL_HANDLE",
+  "check_interval_minutes": 15,
+  "output_directory": "./downloads",
+  "alerts": {
+    "desktop": false,
+    "email": false,
+    "phone_push": false
+  }
+}
